@@ -1,4 +1,4 @@
-# Config
+## Config
 
 First up we need to create _./deploy.conf_ for our staging environment `[stage]`. The `post-deploy` hook command is executed relative to `$path/current/`, so it's safe to add to our repository. This is typically the most important hook, needed to perform tasks such as [re]starting the server. Generally it is good to have a `deployer` user, with the `requiretty` sudoers setting disabled. The `ref` setting specifies a default GIT ref when not passed via the cli, this is a good idea for a staging environment, as typically you do not do tag-based deployments for such an env.
 
@@ -19,7 +19,7 @@ In contrast, a production environment (following the staging env in the same fil
     path /var/www/foo.com
     post-deploy ./restart
 
-# Setup
+## Setup
 
 Once we have _./deploy.conf_ set up in our repo, we can initiate the deployment process, by invoking the `setup` command, along with the `<env>`, which is the staging environment in the case below.
 
