@@ -1,5 +1,3 @@
-# Deployment
-
 ## Staging
 
 Now that we have set up our environment, we can deploy our app to our staging server with the command below. `deploy` exposes the stdio to us for status/debugging purposes, however is also stored on the remote as `/tmp/deploy.log` using the `tee` command.
